@@ -77,7 +77,7 @@ Focused on **Agentic AI, RAG systems, and high-performance APIs**.
 * Scalable ingestion pipeline for large document datasets
 
 
-### **TikTok Insights Tool **
+### **TikTok Insights Tool**
 
 * Developed an automated system to extract real-time TikTok product analytics from Kalodata, including product
 details, creators, shops, and videos.
@@ -85,7 +85,7 @@ details, creators, shops, and videos.
 prompt engineering.
 
 
-### ** AI Recruitment Platform**
+### **AI Recruitment Platform**
 
 * Developed a smart hiring platform with multi-stage evaluation flows.
 * Integrated LLMs to auto-generate stage-specific MCQs and open-ended questions dynamically.
