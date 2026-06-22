@@ -38,9 +38,6 @@ I build scalable applications, AI-powered tools, and cloud solutions.
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
 
 ---
 
@@ -52,6 +49,5 @@ I build scalable applications, AI-powered tools, and cloud solutions.
 
 ## 📫 Connect With Me
 
-- LinkedIn: YOUR_LINKEDIN
-- Portfolio: YOUR_WEBSITE
-- Email: YOUR_EMAIL
+- LinkedIn: https://www.linkedin.com/in/syed-umair-zafar/
+- Email: syedumairzafar@gmail.com
